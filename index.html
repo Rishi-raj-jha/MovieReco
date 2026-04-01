@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MovieReco</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg custom-navbar px-3 fixed-top">
+    <span class="navbar-brand">🎬 MovieRec</span>
+    <input id="searchInput" class="form-control w-25 ms-auto" placeholder="Search..." onkeyup="searchMovies()">
+</nav>
+
+<!-- Hero -->
+<div class="hero">
+    <div class="hero-content">
+        <h1>Interstellar</h1>
+        <p>Explore space and time</p>
+        <button class="btn btn-danger watch-btn" data-title="Interstellar">▶ Play Now</button>
+    </div>
+</div>
+
+<!-- Category -->
+<div class="text-center my-4">
+    <button class="btn btn-light m-1" onclick="filterCategory('all')">All</button>
+    <button class="btn btn-danger m-1" onclick="filterCategory('comedy')">Comedy</button>
+    <button class="btn btn-danger m-1" onclick="filterCategory('action')">Action</button>
+    <button class="btn btn-danger m-1" onclick="filterCategory('sci-fi')">Sci-Fi</button>
+</div>
+
+<!-- Movies -->
+<div class="container">
+    <div class="row g-4">
+
+        <div class="col-md-4 movie-card" data-title="inception" data-category="sci-fi">
+            <div class="card movie-box">
+                <img src="images/inception.jpg">
+                <div class="card-body">
+                    <h5>Inception</h5>
+                    <button class="btn btn-danger btn-sm watch-btn" data-title="Inception">Watch</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4 movie-card" data-title="3 idiots" data-category="comedy">
+            <div class="card movie-box">
+                <img src="images/3idiots.jpg">
+                <div class="card-body">
+                    <h5>3 Idiots</h5>
+                    <button class="btn btn-danger btn-sm watch-btn" data-title="3 Idiots">Watch</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4 movie-card" data-title="rrr" data-category="action">
+            <div class="card movie-box">
+                <img src="images/rrr.jpg">
+                <div class="card-body">
+                    <h5>RRR</h5>
+                    <button class="btn btn-danger btn-sm watch-btn" data-title="RRR">Watch</button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
