@@ -24,7 +24,8 @@ It allows users to browse movies, search by name, and filter by category.
 ---
 
 ## 🌐 Live Website
-👉 https://rishi-raj-jha.MovieReco.github.io//
+ https://rishi-raj-jha.github.io/MovieReco/
+
 
 ---
 
